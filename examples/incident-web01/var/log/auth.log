@@ -1,0 +1,107 @@
+Dec  8 01:25:15 web01 sshd[2000]: Accepted publickey for anna from 10.0.0.5 port 52034 ssh2: ED25519 SHA256:q1Xf3kqY8
+Dec  8 01:25:15 web01 sshd[2000]: pam_unix(sshd:session): session opened for user anna(uid=1000) by (uid=0)
+Dec  8 01:34:15 web01 sudo:    anna : TTY=pts/0 ; PWD=/home/anna ; USER=root ; COMMAND=/usr/bin/journalctl -u nginx
+Dec  8 01:34:15 web01 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by anna(uid=1000)
+Dec  8 02:04:15 web01 sshd[2000]: Received disconnect from 10.0.0.5 port 52034:11: disconnected by user
+Dec  8 02:04:15 web01 sshd[2000]: pam_unix(sshd:session): session closed for user anna
+Dec  8 02:10:03 web01 sshd[2201]: Invalid user ubuntu from 203.0.113.77 port 48559
+Dec  8 02:10:03 web01 sshd[2201]: Failed password for invalid user ubuntu from 203.0.113.77 port 48559 ssh2
+Dec  8 02:10:11 web01 sshd[2202]: Failed password for root from 203.0.113.77 port 59539 ssh2
+Dec  8 02:10:16 web01 sshd[2203]: Invalid user oracle from 203.0.113.77 port 44730
+Dec  8 02:10:16 web01 sshd[2203]: Failed password for invalid user oracle from 203.0.113.77 port 44730 ssh2
+Dec  8 02:10:21 web01 sshd[2204]: Failed password for root from 203.0.113.77 port 45615 ssh2
+Dec  8 02:10:30 web01 sshd[2205]: Failed password for root from 203.0.113.77 port 51219 ssh2
+Dec  8 02:10:37 web01 sshd[2206]: Invalid user admin from 203.0.113.77 port 46994
+Dec  8 02:10:37 web01 sshd[2206]: Failed password for invalid user admin from 203.0.113.77 port 46994 ssh2
+Dec  8 02:10:45 web01 sshd[2207]: Invalid user git from 203.0.113.77 port 58383
+Dec  8 02:10:45 web01 sshd[2207]: Failed password for invalid user git from 203.0.113.77 port 58383 ssh2
+Dec  8 02:10:54 web01 sshd[2208]: Invalid user admin from 203.0.113.77 port 45102
+Dec  8 02:10:54 web01 sshd[2208]: Failed password for invalid user admin from 203.0.113.77 port 45102 ssh2
+Dec  8 02:11:00 web01 sshd[2209]: Invalid user oracle from 203.0.113.77 port 52474
+Dec  8 02:11:00 web01 sshd[2209]: Failed password for invalid user oracle from 203.0.113.77 port 52474 ssh2
+Dec  8 02:11:05 web01 sshd[2210]: Invalid user oracle from 203.0.113.77 port 52665
+Dec  8 02:11:05 web01 sshd[2210]: Failed password for invalid user oracle from 203.0.113.77 port 52665 ssh2
+Dec  8 02:11:11 web01 sshd[2211]: Failed password for root from 203.0.113.77 port 49502 ssh2
+Dec  8 02:11:15 web01 sshd[2212]: Invalid user test from 203.0.113.77 port 51050
+Dec  8 02:11:15 web01 sshd[2212]: Failed password for invalid user test from 203.0.113.77 port 51050 ssh2
+Dec  8 02:11:19 web01 sshd[2213]: Invalid user admin from 203.0.113.77 port 57802
+Dec  8 02:11:19 web01 sshd[2213]: Failed password for invalid user admin from 203.0.113.77 port 57802 ssh2
+Dec  8 02:11:26 web01 sshd[2214]: Failed password for deploy from 203.0.113.77 port 43485 ssh2
+Dec  8 02:11:30 web01 sshd[2215]: Invalid user oracle from 203.0.113.77 port 40653
+Dec  8 02:11:30 web01 sshd[2215]: Failed password for invalid user oracle from 203.0.113.77 port 40653 ssh2
+Dec  8 02:11:36 web01 sshd[2216]: Invalid user oracle from 203.0.113.77 port 42795
+Dec  8 02:11:36 web01 sshd[2216]: Failed password for invalid user oracle from 203.0.113.77 port 42795 ssh2
+Dec  8 02:11:41 web01 sshd[2217]: Invalid user oracle from 203.0.113.77 port 52621
+Dec  8 02:11:41 web01 sshd[2217]: Failed password for invalid user oracle from 203.0.113.77 port 52621 ssh2
+Dec  8 02:11:46 web01 sshd[2218]: Invalid user admin from 203.0.113.77 port 49193
+Dec  8 02:11:46 web01 sshd[2218]: Failed password for invalid user admin from 203.0.113.77 port 49193 ssh2
+Dec  8 02:11:50 web01 sshd[2219]: Failed password for deploy from 203.0.113.77 port 44709 ssh2
+Dec  8 02:11:56 web01 sshd[2220]: Invalid user git from 203.0.113.77 port 43287
+Dec  8 02:11:56 web01 sshd[2220]: Failed password for invalid user git from 203.0.113.77 port 43287 ssh2
+Dec  8 02:12:03 web01 sshd[2221]: Failed password for deploy from 203.0.113.77 port 64690 ssh2
+Dec  8 02:12:11 web01 sshd[2222]: Invalid user git from 203.0.113.77 port 52124
+Dec  8 02:12:11 web01 sshd[2222]: Failed password for invalid user git from 203.0.113.77 port 52124 ssh2
+Dec  8 02:12:20 web01 sshd[2223]: Failed password for root from 203.0.113.77 port 63843 ssh2
+Dec  8 02:12:29 web01 sshd[2224]: Invalid user oracle from 203.0.113.77 port 62337
+Dec  8 02:12:29 web01 sshd[2224]: Failed password for invalid user oracle from 203.0.113.77 port 62337 ssh2
+Dec  8 02:12:35 web01 sshd[2225]: Invalid user test from 203.0.113.77 port 52788
+Dec  8 02:12:35 web01 sshd[2225]: Failed password for invalid user test from 203.0.113.77 port 52788 ssh2
+Dec  8 02:12:44 web01 sshd[2226]: Invalid user ubuntu from 203.0.113.77 port 55616
+Dec  8 02:12:44 web01 sshd[2226]: Failed password for invalid user ubuntu from 203.0.113.77 port 55616 ssh2
+Dec  8 02:12:50 web01 sshd[2227]: Invalid user git from 203.0.113.77 port 45203
+Dec  8 02:12:50 web01 sshd[2227]: Failed password for invalid user git from 203.0.113.77 port 45203 ssh2
+Dec  8 02:12:56 web01 sshd[2228]: Invalid user git from 203.0.113.77 port 60513
+Dec  8 02:12:56 web01 sshd[2228]: Failed password for invalid user git from 203.0.113.77 port 60513 ssh2
+Dec  8 02:13:01 web01 sshd[2229]: Invalid user admin from 203.0.113.77 port 45425
+Dec  8 02:13:01 web01 sshd[2229]: Failed password for invalid user admin from 203.0.113.77 port 45425 ssh2
+Dec  8 02:13:08 web01 sshd[2230]: Invalid user oracle from 203.0.113.77 port 44749
+Dec  8 02:13:08 web01 sshd[2230]: Failed password for invalid user oracle from 203.0.113.77 port 44749 ssh2
+Dec  8 02:13:17 web01 sshd[2231]: Invalid user git from 203.0.113.77 port 51118
+Dec  8 02:13:17 web01 sshd[2231]: Failed password for invalid user git from 203.0.113.77 port 51118 ssh2
+Dec  8 02:13:23 web01 sshd[2232]: Invalid user admin from 203.0.113.77 port 44927
+Dec  8 02:13:23 web01 sshd[2232]: Failed password for invalid user admin from 203.0.113.77 port 44927 ssh2
+Dec  8 02:13:32 web01 sshd[2233]: Failed password for root from 203.0.113.77 port 61333 ssh2
+Dec  8 02:13:37 web01 sshd[2234]: Invalid user admin from 203.0.113.77 port 59575
+Dec  8 02:13:37 web01 sshd[2234]: Failed password for invalid user admin from 203.0.113.77 port 59575 ssh2
+Dec  8 02:13:46 web01 sshd[2235]: Invalid user test from 203.0.113.77 port 53675
+Dec  8 02:13:46 web01 sshd[2235]: Failed password for invalid user test from 203.0.113.77 port 53675 ssh2
+Dec  8 02:13:54 web01 sshd[2236]: Invalid user test from 203.0.113.77 port 60676
+Dec  8 02:13:54 web01 sshd[2236]: Failed password for invalid user test from 203.0.113.77 port 60676 ssh2
+Dec  8 02:13:58 web01 sshd[2237]: Invalid user git from 203.0.113.77 port 48884
+Dec  8 02:13:58 web01 sshd[2237]: Failed password for invalid user git from 203.0.113.77 port 48884 ssh2
+Dec  8 02:14:03 web01 sshd[2238]: Failed password for deploy from 203.0.113.77 port 62271 ssh2
+Dec  8 02:14:11 web01 sshd[2239]: Invalid user admin from 203.0.113.77 port 53118
+Dec  8 02:14:11 web01 sshd[2239]: Failed password for invalid user admin from 203.0.113.77 port 53118 ssh2
+Dec  8 02:14:20 web01 sshd[2240]: Invalid user oracle from 203.0.113.77 port 45343
+Dec  8 02:14:20 web01 sshd[2240]: Failed password for invalid user oracle from 203.0.113.77 port 45343 ssh2
+Dec  8 02:14:28 web01 sshd[2241]: Invalid user test from 203.0.113.77 port 59040
+Dec  8 02:14:28 web01 sshd[2241]: Failed password for invalid user test from 203.0.113.77 port 59040 ssh2
+Dec  8 02:14:36 web01 sshd[2242]: Invalid user oracle from 203.0.113.77 port 50753
+Dec  8 02:14:36 web01 sshd[2242]: Failed password for invalid user oracle from 203.0.113.77 port 50753 ssh2
+Dec  8 02:14:52 web01 sshd[2290]: Accepted password for deploy from 203.0.113.77 port 51877 ssh2
+Dec  8 02:14:52 web01 sshd[2290]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+Dec  8 02:16:10 web01 sudo:   deploy : TTY=pts/1 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/sbin/useradd -m -s /bin/bash sysupdate
+Dec  8 02:16:10 web01 useradd[2390]: new group: name=sysupdate, GID=1002
+Dec  8 02:16:10 web01 useradd[2390]: new user: name=sysupdate, UID=1002, GID=1002, home=/home/sysupdate, shell=/bin/bash, from=/dev/pts/1
+Dec  8 02:17:02 web01 sudo:   deploy : TTY=pts/1 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/sbin/usermod -aG sudo sysupdate
+Dec  8 02:17:02 web01 usermod[2395]: add 'sysupdate' to group 'sudo'
+Dec  8 02:17:02 web01 usermod[2395]: add 'sysupdate' to shadow group 'sudo'
+Dec  8 02:17:40 web01 sudo:   deploy : TTY=pts/1 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/mkdir -p /home/sysupdate/.ssh
+Dec  8 02:17:58 web01 sudo:   deploy : TTY=pts/1 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/tee /home/sysupdate/.ssh/authorized_keys
+Dec  8 02:18:45 web01 sudo:   deploy : TTY=pts/1 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/tee -a /etc/crontab
+Dec  8 02:21:13 web01 sshd[2290]: Received disconnect from 203.0.113.77 port 51877:11: disconnected by user
+Dec  8 02:21:13 web01 sshd[2290]: pam_unix(sshd:session): session closed for user deploy
+Dec  8 03:17:01 web01 CRON[2403]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  8 03:17:01 web01 CRON[2403]: pam_unix(cron:session): session closed for user root
+Dec  8 04:02:33 web01 sshd[2510]: Accepted publickey for sysupdate from 198.51.100.200 port 40122 ssh2: ED25519 SHA256:Zt9pW0aLk
+Dec  8 04:02:33 web01 sshd[2510]: pam_unix(sshd:session): session opened for user sysupdate(uid=1002) by (uid=0)
+Dec  8 04:03:10 web01 sudo: sysupdate : TTY=pts/0 ; PWD=/home/sysupdate ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Dec  8 04:06:51 web01 sshd[2510]: Received disconnect from 198.51.100.200 port 40122:11: disconnected by user
+Dec  8 09:00:14 web01 sshd[2600]: Accepted publickey for anna from 10.0.0.5 port 53717 ssh2: ED25519 SHA256:q1Xf3kqY8
+Dec  8 09:00:14 web01 sshd[2600]: pam_unix(sshd:session): session opened for user anna(uid=1000) by (uid=0)
+Dec  8 09:16:14 web01 sudo:    anna : TTY=pts/0 ; PWD=/home/anna ; USER=root ; COMMAND=/usr/bin/apt-get update
+Dec  8 09:16:14 web01 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by anna(uid=1000)
+Dec  8 09:41:14 web01 sshd[2600]: Received disconnect from 10.0.0.5 port 53717:11: disconnected by user
+Dec  8 09:41:14 web01 sshd[2600]: pam_unix(sshd:session): session closed for user anna
+Dec  8 15:17:01 web01 CRON[2415]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  8 15:17:01 web01 CRON[2415]: pam_unix(cron:session): session closed for user root

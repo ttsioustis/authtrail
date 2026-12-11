@@ -1,0 +1,7 @@
+root:x:0:
+adm:x:4:anna
+sudo:x:27:anna,sysupdate
+www-data:x:33:
+anna:x:1000:
+deploy:x:1001:
+sysupdate:x:1002:

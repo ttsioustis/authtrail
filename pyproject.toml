@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "authtrail"
+version = "0.1.0"
+description = "Reconstruct Linux intrusion timelines from auth logs and system files, with line-level evidence."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Theodoros Sioustis" }]
+keywords = ["forensics", "incident-response", "linux", "dfir", "security"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: POSIX :: Linux",
+    "Topic :: Security",
+    "Topic :: System :: Logging",
+]
+
+[project.scripts]
+authtrail = "authtrail.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["authtrail*"]
