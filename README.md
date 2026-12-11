@@ -51,7 +51,7 @@ The full Markdown report for this incident is in [`examples/sample-report.md`](e
 ## Installation
 
 ```bash
-git clone https://github.com/<you>/authtrail.git
+git clone https://github.com/ttsioustis/authtrail.git
 cd authtrail
 pip install .            # or run without installing: python -m authtrail ...
 ```
